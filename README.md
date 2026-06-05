@@ -7,6 +7,7 @@ A full-stack, production-ready chat platform enabling **real-time communication*
 ## 🔗 Live Demo
 
 * 🌐 **Live Application:** https://howdy-frontend-1zs1.vercel.app/
+* 🌐 **Post Llnk:** [On clicking this link, you will be redirected to linkedIn](https://www.linkedin.com/posts/utkarsh-maurya-24b884292_built-a-full-stack-real-time-chat-application-ugcPost-7440827581106565120-8tEt/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEb25FsBUUumpIpybt4BjXbHBgUMEElY-8o), scroll down a little bit to see demo video of the project there.
 ---
 
 ## 🚀 Key Highlights
